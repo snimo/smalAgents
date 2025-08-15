@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Entorno virtual
+.venv/
+venv/
+ENV/
+
+# PyCharm
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs y cachés
+*.log
+*.tmp
+.cache/
+.gradio/
+
+# Variables de entorno
+.env
+.env.*

@@ -1,0 +1,13 @@
+smolagents[toolkit]
+smolagents
+gradio
+pyyaml
+requests
+pytz
+langchain_groq
+litellm
+requests
+wikipedia-api
+phoenix
+smolagents[telemetry,toolkit]
+smolagents[docker]
